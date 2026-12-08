@@ -1,14 +1,15 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
-// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
-// modules, no library and no network request), and the program hands it in. It copies game/ and
-// screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
-// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
-// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
-// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
-// in screenshots/ (the first by name is the cover) and run it.
+// Chainstrike Soccer — entrypoint for the best-soccer-game bounty (Node 22, standard library
+// only). The game itself lives in this directory's game/ folder: plain static files a desktop
+// browser loads fully offline (game/index.html plus classic scripts under game/src/, no library
+// and no network request). It is an original 5-a-side soccer game built around one rule — four
+// straight completed passes arm a team's next shot, and a goal scored with it counts double.
+// This program hands the entry in: it copies game/ and screenshots/ from beside this file to
+// the output directory and writes dossier.json there, the summary the judge reads, using the
+// vendored make.fun library. screenshots/ holds four JPEG captures of real matches (the first
+// by name is the cover: a chain goal settling, mid-match).
 //
-// Serve it locally with `node serve.ts`, then open http://localhost:8080.
+// Serve it locally with `node serve.ts --port 8901`, then open http://localhost:8901/ — or just
+// open game/index.html in a browser, no server needed.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
